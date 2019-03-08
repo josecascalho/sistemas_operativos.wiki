@@ -1,0 +1,1 @@
+Irei introduzir aqui informação sobre as tarefas desenvolvidas em laboratório nas aulas de Sistemas Operativos.
